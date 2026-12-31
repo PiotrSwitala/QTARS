@@ -1,0 +1,22 @@
+[Unit]
+Description=QTARS: the screen
+After=qtars-engine.service seatd.service systemd-udev-settle.service
+Wants=seatd.service systemd-udev-settle.service
+Conflicts=getty@tty1.service
+StartLimitIntervalSec=0
+
+[Service]
+User=qtars
+SupplementaryGroups=video render audio input
+TTYPath=/dev/tty1
+StandardInput=tty-force
+StandardOutput=journal
+StandardError=journal
+TTYReset=yes
+TTYVHangup=yes
+ExecStart=/usr/lib/qtars/screen.sh
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

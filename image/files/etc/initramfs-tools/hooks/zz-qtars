@@ -1,0 +1,9 @@
+#!/bin/sh
+# Only what is needed to reach the stick (MODULES=list, conf.d/qtars): USB, card readers, CD. Everything else, such as
+# graphics with its 150 MB of firmware, loads a second later from the stick itself. Old machines read this part slowly.
+[ "$1" = prereqs ] && { echo; exit 0; }
+. /usr/share/initramfs-tools/hook-functions
+copy_modules_dir kernel/drivers/usb/host
+copy_modules_dir kernel/drivers/usb/storage
+manual_add_modules sd_mod sr_mod cdrom ahci ata_piix sdhci_pci sdhci_acpi mmc_block rtsx_pci_sdmmc rtsx_usb_sdmmc virtio_pci virtio_blk virtio_scsi \
+  usbhid hid_generic loop vfat exfat isofs squashfs overlay nls_cp437 nls_ascii nls_iso8859-1 nls_utf8

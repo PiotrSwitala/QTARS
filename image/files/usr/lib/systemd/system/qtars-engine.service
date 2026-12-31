@@ -1,0 +1,10 @@
+[Unit]
+Description=QTARS: the tests
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/qtars/main.py
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

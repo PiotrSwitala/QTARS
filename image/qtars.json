@@ -1,0 +1,17 @@
+{
+ "language": "pl",
+ "tester": "",
+ "footer": "",
+ "limits": {
+  "battery_remark": 80,
+  "battery_strong": 70,
+  "battery_fail": 50,
+  "wear_fail": 90,
+  "temp_remark": 80,
+  "temp_fail": 90,
+  "slowdown_remark": 30,
+  "cpu_minutes": 10,
+  "memtest_passes": 1,
+  "memtest_hours": 24
+ }
+}
