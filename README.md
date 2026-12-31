@@ -126,6 +126,12 @@ docker run --rm --privileged -v "$PWD:/src:ro" -v "$PWD/work:/work" debian:trixi
 | `image/` | the stick: packages, start menu, services |
 | `tests/` | `python3 -m unittest discover tests`; `python3 tests/demo.py` shows the screens with a made-up laptop |
 
+## Support QTARS
+
+QTARS is free and open source. If you find it useful, you can support its development. Your contribution helps me maintain the project and improve it.
+
+☕ **[Donate via Suppi](https://suppi.pl/switala)** — thank you for your support! ❤️
+
 ## Licence
 
 [MIT](LICENSE) for QTARS itself, © 2026 [Piotr Świtała](https://switala.win); the other programs in the image keep their own ([SOURCES.md](SOURCES.md)).
